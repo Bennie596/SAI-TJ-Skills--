@@ -1,13 +1,16 @@
-[README.md](https://github.com/user-attachments/files/35098716/README.md)
 # 协作交付规范 · 精简独立版
 
-发布包：`协作交付规范-精简独立版Skills_v3.0_20261120.zip`；技能标识（slug）：`collab-delivery`；版本 v3.0.0；生成日期 2026-11-20。
+![Version](https://img.shields.io/badge/version-v3.0.0-2563eb) ![Slug](https://img.shields.io/badge/slug-collab--delivery-10b981) ![License](https://img.shields.io/badge/license-MIT-64748b) ![Date](https://img.shields.io/badge/release-2026--11--20-f59e0b)
+
+> **正式下载入口**：推荐前往 [**Releases · v3.0.0**](https://github.com/Bennie596/SAI-TJ-Skills--/releases/tag/v3.0.0) 下载文件名规范的独立发布包 `SAI-PM-XZJF-Skills_v3.0_20261120.zip`（`45,525` bytes）。仓库根目录原有历史文件保留以便兼容既有引用。
+
+技能标识（slug）：`collab-delivery` ｜ 版本：`v3.0.0` ｜ 生成日期：`2026-11-20`
 
 ## 是什么
 
 一套把单个执行者或多助手团队按“登记—派发—制作—接回—独审—退修—接受—交回”规范协作的可加载技能（Skill）。核心是四约束：真实执行者、同版独审、事件不冒充阶段、核验与接受分离。它不是可自主调度的 Agent，也不是确定性工作流引擎，不自带后台定时器或跨设备恢复。
 
-统一为中性名“协作交付规范”）与**结构精简**（删除 840 个上游源快照文件及历史素材，保留主架构与最实用功能）。
+统一为中性名“协作交付规范”并完成**结构精简**（删除 840 个上游源快照文件及历史素材，保留主架构与最实用功能）。
 
 ## 来源
 
@@ -16,7 +19,7 @@
 ## 产物清单
 
 | 文件或目录 | 作用 |
-|---|---|
+| --- | --- |
 | `collab-delivery/SKILL.md` | 唯一加载入口 |
 | `collab-delivery/references/*.md` | 10 类认知执行层，按导航渐进加载 |
 | `collab-delivery/scripts/*.py` | 4 个可执行契约脚本（严格验收、状态归并、宿主适配、场景门禁） |
@@ -28,7 +31,7 @@
 
 ## 复现步骤
 
-解压后将整个 `collab-delivery` 目录交给支持目录式技能的宿主，通过其原生入口加载 `SKILL.md`，保留 references / assets / scripts / contracts。运行回归测试（Python 3.9+，仅标准库）：
+解压后将整个 `collab-delivery` 目录交给支持目录式技能的宿主，通过其原生入口加载 `SKILL.md`，保留 `references` / `assets` / `scripts` / `contracts`。运行回归测试（Python 3.9+，仅标准库）：
 
 ```powershell
 python -B -m unittest discover -s collab-delivery/tests -v
